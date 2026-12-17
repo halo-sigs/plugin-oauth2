@@ -26,6 +26,16 @@ spec:
       label: "自定义单点登录 OAuth 配置"
       formSchema:
         - $formkit: text
+          name: displayName
+          label: "登录显示名称"
+          value: "SSO"
+          help: "显示在登录入口和用户绑定入口的名称。"
+        - $formkit: text
+          name: logo
+          label: "登录图标地址"
+          value: "/plugins/plugin-oauth2/assets/static/sso.svg"
+          help: "支持完整 URL 或站点可访问的图片路径。"
+        - $formkit: text
           name: clientId
           label: "Client ID"
           validation: required:trim
